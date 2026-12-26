@@ -1,0 +1,7 @@
+agno==3.3.6
+streamlit==1.65.0
+google-genai==2.33.0
+python-dotenv==1.2.4
+tavily-python==0.8.5
+pymupdf==1.28.2
+pydantic==2.14.4
